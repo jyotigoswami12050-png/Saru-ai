@@ -1,0 +1,6 @@
+{
+  "name": "SARU AI",
+  "description": "Bilingual Hindi and English AI assistant with persistent memory, multi-model comparison, and Gemini Live API visual studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
